@@ -15,8 +15,8 @@ import { PageHero } from "@/components/site/page-hero";
 // };
 
 const CALENDLY_URLS: Record<Lang, string> = {
-  en: "https://calendly.com/juliedespres5/discovery-call",
-  fr: "https://calendly.com/juliedespres5/discovery-call?locale=fr",
+  en: "https://calendly.com/timothyattah100/30min",
+  fr: "https://calendly.com/timothyattah100/30min?locale=fr",
 };
 
 export function ContactPage({ lang }: { lang: Lang }) {
@@ -98,7 +98,10 @@ export function ContactPage({ lang }: { lang: Lang }) {
             <h2 className="mt-3 font-display text-title">{t.bookTitle}</h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
               {t.bookLede}{" "}
-              <a className="text-accent hover:underline" href={`mailto:${t.email}`}>
+              <a
+                className="text-accent hover:underline"
+                href={`mailto:${t.email}`}
+              >
                 {t.email}
               </a>
             </p>
@@ -109,18 +112,30 @@ export function ContactPage({ lang }: { lang: Lang }) {
             <div className="rounded-md border border-line bg-paper p-5 text-left shadow-sm">
               <div className="flex items-center gap-2">
                 <span className="size-2 rounded-full bg-accent" aria-hidden />
-                <p className="text-sm font-medium text-ink">{t.bookCard1Title}</p>
+                <p className="text-sm font-medium text-ink">
+                  {t.bookCard1Title}
+                </p>
               </div>
-              <p className="mt-2 text-sm font-medium text-accent">{t.bookCard1Meta}</p>
-              <p className="mt-2 text-sm leading-relaxed text-muted">{t.bookCard1Body}</p>
+              <p className="mt-2 text-sm font-medium text-accent">
+                {t.bookCard1Meta}
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                {t.bookCard1Body}
+              </p>
             </div>
             <div className="rounded-md border border-line bg-paper p-5 text-left shadow-sm">
               <div className="flex items-center gap-2">
                 <span className="size-2 rounded-full bg-ink" aria-hidden />
-                <p className="text-sm font-medium text-ink">{t.bookCard2Title}</p>
+                <p className="text-sm font-medium text-ink">
+                  {t.bookCard2Title}
+                </p>
               </div>
-              <p className="mt-2 text-sm font-medium text-muted">{t.bookCard2Meta}</p>
-              <p className="mt-2 text-sm leading-relaxed text-muted">{t.bookCard2Body}</p>
+              <p className="mt-2 text-sm font-medium text-muted">
+                {t.bookCard2Meta}
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                {t.bookCard2Body}
+              </p>
             </div>
           </div>
 
@@ -140,7 +155,9 @@ export function ContactPage({ lang }: { lang: Lang }) {
       <section className="mx-auto grid max-w-6xl gap-12 px-4 py-16 md:grid-cols-12 md:px-6 md:py-24">
         <div className="md:col-span-5">
           <h2 className="font-display text-title">{t.messageSectionTitle}</h2>
-          <p className="mt-3 text-sm leading-relaxed text-muted">{t.messageSectionLede}</p>
+          <p className="mt-3 text-sm leading-relaxed text-muted">
+            {t.messageSectionLede}
+          </p>
 
           <ul className="mt-8 space-y-3">
             {t.points.map((point) => (
@@ -151,16 +168,24 @@ export function ContactPage({ lang }: { lang: Lang }) {
           </ul>
 
           <div className="mt-10 space-y-2">
-            <a className="block font-display text-3xl hover:text-accent" href={t.phoneHref}>
+            <a
+              className="block font-display text-3xl hover:text-accent"
+              href={t.phoneHref}
+            >
               {t.phone}
             </a>
-            <a className="block text-sm hover:text-accent" href={`mailto:${t.email}`}>
+            <a
+              className="block text-sm hover:text-accent"
+              href={`mailto:${t.email}`}
+            >
               {t.email}
             </a>
           </div>
 
           <h3 className="mt-10 font-display text-2xl">{t.asideTitle}</h3>
-          <p className="mt-3 text-sm leading-relaxed text-muted">{t.asideBody}</p>
+          <p className="mt-3 text-sm leading-relaxed text-muted">
+            {t.asideBody}
+          </p>
         </div>
 
         <form
@@ -171,8 +196,18 @@ export function ContactPage({ lang }: { lang: Lang }) {
           <h2 className="font-display text-3xl">{t.formTitle}</h2>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <Field label={t.name} name="name" autoComplete="name" />
-            <Field label={t.emailLabel} name="email" type="email" autoComplete="email" />
-            <Field label={t.phoneLabel} name="phone" type="tel" autoComplete="tel" />
+            <Field
+              label={t.emailLabel}
+              name="email"
+              type="email"
+              autoComplete="email"
+            />
+            <Field
+              label={t.phoneLabel}
+              name="phone"
+              type="tel"
+              autoComplete="tel"
+            />
             <label className="block text-sm">
               <span className="text-muted">{t.iAm}</span>
               <select
@@ -208,10 +243,13 @@ export function ContactPage({ lang }: { lang: Lang }) {
             </label>
           </div>
 
-          {error ? <p className="mt-4 text-sm text-accent-deep">{error}</p> : null}
+          {error ? (
+            <p className="mt-4 text-sm text-accent-deep">{error}</p>
+          ) : null}
           {sent ? (
             <p className="mt-4 text-sm leading-relaxed">
-              <span className="font-medium">{t.successTitle}</span> {t.successBody}
+              <span className="font-medium">{t.successTitle}</span>{" "}
+              {t.successBody}
             </p>
           ) : null}
 
